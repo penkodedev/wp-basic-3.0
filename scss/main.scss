@@ -1,0 +1,78 @@
+/*! -------------------------------------------------
+Theme Name: Penkode Framework 3.0
+Theme URI: http://www.penkode.com/
+Description: Penkode Framework WordPress theme. You can create a child theme, but it's not necesary. You can create your theme through the SASS files included for build your WordPress site. Created by Paulo Ramalho.
+Author: Paulo Ramalho (wwww.penkode.com)
+Author web: www.penkode.com
+Author URI: www.penkode.com
+Version: 3.0
+.
+For exclusive use of Penkode clients.
+.
+----------------------------------------------*/
+
+
+//*** ABSTRACTS Mixings
+@import "abstracts/-mixins/mixins";
+@import "abstracts/-mixins/mixins-effects";
+
+//*** ABSTRACTS Variables
+@import "abstracts/-variables/fonts";
+@import "abstracts/-variables/colors";
+@import "abstracts/-variables/layout";
+@import "abstracts/-variables/tables";
+
+
+//*** BASE
+@import "base/effects";
+@import "base/fields";
+@import "base/fonts";
+@import "base/font-face";
+@import "base/resets";
+@import "base/tables";
+
+
+//*** COMPONENTS
+@import "components/accordions";
+@import "components/animations";
+@import "components/grid-layout";
+@import "components/grid-posts-col";  // choose between col or full for post grid
+//@import "components/grid-posts-full"; // choose between col or full for post grid
+@import "components/modals";
+@import "components/see-more";
+
+//*** COMPONENTS Navigation
+@import "components/nav/nav-megamenu";
+@import "components/nav/nav-main";
+@import "components/nav/nav-footer";
+@import "components/nav/nav-float";
+@import "components/nav/nav-mobile";
+@import "components/nav/links";
+@import "components/nav/buttons";
+@import "components/nav/pagination";
+@import "components/nav/social";
+
+
+//*** PAGES
+@import "pages/pages";
+@import "pages/pages-archives";
+@import "pages/pages-singles";
+@import "pages/front-page";
+
+
+//*** RESPONSIVE
+@import "responsive/media-queries";
+
+
+//*** VENDORS
+@import "vendors/plugins";
+@import "vendors/woocommerce"; // enable or disable custom WOOCOMMERCE styles
+
+//*** WORDPRESS CORE
+@import "wp-core/gutenberg";
+@import "wp-core/media";
+@import "wp-core/search";
+@import "wp-core/login";
+@import "wp-core/header";
+@import "wp-core/sidebar";
+@import "wp-core/footer";

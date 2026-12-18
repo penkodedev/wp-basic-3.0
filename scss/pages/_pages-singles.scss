@@ -1,0 +1,60 @@
+.custom-field-container {
+    background-color: #efefef;
+    padding: 12px;
+
+    p {
+        margin-bottom: 0;
+    }
+}
+
+
+.post-image img {
+	margin: 20px auto 40px auto;
+}
+
+.api-post-content img {
+	height: auto;
+	max-width: 100%;
+}
+
+/*
+----------------------------
+    @AUTHOR  
+----------------------------
+*/
+.author-container {
+    @include copy-text;
+    display: grid;
+    grid-template-rows: 30px 50px;
+    grid-template-columns: 80px 70%;
+    grid-gap: 12px;
+    grid-template-areas:
+        "media name"
+        "media desc";
+    padding: 60px 0;
+    margin: 0 0 80px 0;
+
+    .author-name {
+        grid-area: name;
+        align-self: end;
+        font-weight: $bold;
+        font-size: 1.4em !important;
+    }
+
+    .author-desc {
+        grid-area: desc;
+
+        p {
+            font-size: 0.8em !important;
+            font-weight: $normal;
+            line-height: $text-lh/1;
+            max-width: 550px;
+        }
+    }
+}
+
+.author-container img {
+    grid-area: media;
+    align-self: start;
+    border-radius: 100px;
+}

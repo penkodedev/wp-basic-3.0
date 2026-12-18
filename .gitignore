@@ -1,0 +1,30 @@
+# Local development dependencies and tooling.
+node_modules/
+/vendor/
+/.vscode/
+/.idea/
+
+# Local environment and private credentials.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Sass/compiler and application logs.
+/sass-error.css
+.sass-cache/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Operating system files and editor backups.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
