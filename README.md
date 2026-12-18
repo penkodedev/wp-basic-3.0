@@ -1,4 +1,4 @@
-# * Penkode WordPress Framework *
+# * Penkode WordPress Framework 3.0 *
 ### English 
 
 # SCSS Project Structure
